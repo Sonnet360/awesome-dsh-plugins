@@ -5,7 +5,7 @@
 ## 皮肤 / 主题
 
 - [dsh-skins](https://github.com/Moeblack/dsh-skins) — Web UI 皮肤合集（含 harbor 夕港黄昏皮肤） ⭐2 · `dsh plugin add @dsh-external/dsh-web-skins`
-- [dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) — DSH Web 鲸鱼娘皮肤系列（深海女仆工坊） ⭐3212
+- [dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) — DSH Web 鲸鱼娘皮肤系列（深海女仆工坊） ⭐3213
 - [dsh-qq2006](https://github.com/LaplaceYoung/dsh-qq2006) — QQ2006 复古皮肤 ⭐36
 - [dsh-deepcel](https://github.com/Small-tailqwq/dsh-deepcel) — 模仿 Excel 的皮肤 ⭐17
 - [dsh-tonghuashun](https://github.com/AdamPlatin123/dsh-tonghuashun) — 同花顺行情终端风格皮肤 + 代码量 K 线面板 ⭐3
@@ -19,7 +19,7 @@
 
 ## 界面增强 / 面板
 
-- [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) — 侧边栏完整工作台：文件渲染编辑/终端/Git/子代理，支持三方注册 Tab ⭐5535 · `dsh plugin add dsh-better-sidebar`
+- [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) — 侧边栏完整工作台：文件渲染编辑/终端/Git/子代理，支持三方注册 Tab ⭐5538 · `dsh plugin add dsh-better-sidebar`
 - [dsh-side-panel](https://github.com/ccq1/dsh-side-panel) — 侧边栏集成文件浏览器、终端和 Git 审查 ⭐16 · `dsh plugin add @dsh-external/dsh-side-panel`
 - [ui-status-label](https://github.com/alingalingling/ui-status-label) — 把鲸鱼娘思考时的 "deep diving" 状态文案自定义 ⭐51 · `dsh plugin add dsh-ui-status-label`
 - [dsh-web-archive](https://github.com/renat3u/dsh-web-archive) — 折叠对话中的 Think、Bash 等「无用消息」 ⭐6 · `dsh plugin add dsh-web-archive`
@@ -69,7 +69,7 @@
 - [dsh-sidebar-tidy](https://github.com/weibaohui/dsh-sidebar-tidy) — 侧栏收纳和整理。 ⭐1 · `dsh plugin --profile web add @weibaohui/dsh-sidebar-tidy`
 - [dsh-usage-chart](https://github.com/Max-Samson/dsh-usage-chart) — 模型使用量与消耗统计图表。 ⭐9 · `dsh plugin --profile web add dsh-usage-chart`
 - [dsh-sidebar-density](https://github.com/LUgABeEEE/dsh-sidebar-density) — 调整 DSH 侧栏列表密度和布局。 ⭐1
-- [dsh-model-tidy](https://github.com/star-Cosmo/dsh-model-tidy) — 隐藏、重命名及排序模型与提供方。 ⭐7
+- [dsh-model-tidy](https://github.com/star-Cosmo/dsh-model-tidy) — 隐藏、重命名及排序模型与提供方。 ⭐8
 - [dsh-theme-un](https://github.com/muzapar00/united_nation_skin_deepseek_harness) — 联合国风格皮肤与语言选择器。 ⭐1 · `dsh plugin --profile web add github:muzapar00/united_nation_skin_deepseek_harness`
 - [dsh-quote-context](https://github.com/Yhx888/dsh-quote-context) — 会话划词引用、批注及原文跳转。 · `dsh plugin --profile web add github:Yhx888/dsh-quote-context`
 - [dsh-mindmap-live](https://github.com/SSShooter/dsh-mindmap-live) — 会话中的实时思维导图。 ⭐4
